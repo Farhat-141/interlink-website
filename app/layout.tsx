@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Interlink Club",
-  description: "The one club of its kind",
+  description: "A multidisciplinary university club connecting innovators across fields.",
 };
 
 export default function RootLayout({
